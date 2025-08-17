@@ -1,0 +1,40 @@
+{
+    "info": {
+        "name": "Spam Check Review",
+        "_postman_id": "b12f8d3d-1234-4567-890a-abcdef123456",
+        "description": "Collection for testing the Vercel spam-check-review endpoint",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Spam Check",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"text\": \"This is a great book, buy now!\"\n}"
+                },
+                "url": {
+                    "raw": "https://spam-check-review.vercel.app/api/spam-check-review",
+                    "protocol": "https",
+                    "host": [
+                        "spam-check-review",
+                        "vercel",
+                        "app"
+                    ],
+                    "path": [
+                        "api",
+                        "spam-check-review"
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}
